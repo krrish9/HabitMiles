@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">HabitMiles uses this service to measure your scrolling distance in real-time and compare it to physical walking, helping you maintain a healthy digital balance.</string>
+</resources>
